@@ -1,0 +1,12 @@
+# Epic Ideas
+
+* Playback
+** RFID/NFC triggered playback from SD
+*** Playlist: M3U / ID3 Track# / Filename
+** Volume control
+
+* Configuration
+** SD card
+** User interface
+*** Webserver
+*** USB: Windows / WebUSB
