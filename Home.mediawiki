@@ -10,3 +10,16 @@
 ** User interface
 *** Webserver
 *** USB: Windows / WebUSB
+
+
+# Misc
+* SD Card
+** /mp3
+** /brickie/config/hardware.ini (SPI pins, I2C adresses)
+** /brickie/config/system.ini (WiFi configs, update servers, power mgmt, ...)
+** /brickie/config/brickie.ini (subsystems, music sources, max volume, ...)
+** /brickie/database/<UID>.ini (playlist)
+** /brickie/firmware/feather.bin
+* FRAM
+** 0x0000-0x07ff ( 2kb) -> config
+** 0x0800-0x0fff ( 2kb) -> list of current posititions in playlists
