@@ -9,7 +9,7 @@
 ** SD card
 ** User interface
 *** Webserver
-*** USB: Windows / WebUSB
+*** USB: QT+QtUsb->QNetworkAccessUsbBackend / WebUSB
 
 
 # Misc
