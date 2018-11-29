@@ -3,17 +3,23 @@
 === Playback ===
 * RFID/NFC triggered playback from SD
 ** Playlist: M3U / ID3 Track# / Filename
-* Volume control
 
 === Database ===
 * UID -> Title, Image, playlist, play-mode (album, audiobook, random, ...)
 
 === Configuration ===
 * Usage control
-** Global on/off times
+** General on/off times (block power-on, force power-off)
 ** Regular time allowances
-** Last-round (good night)
-
+** Last-round (good night), sleep timer
+* Media control
+** Min & max volume level
+** 
+* Subsystems
+** WiFi: always on, periodic on, on-activity on
+** Webserver: always on, while-charging, on-multicast/mqtt on, 
+** USB: ...
+** RFID/NFC: polling interval, no-longer present retry count
 
 == Misc ==
 
