@@ -40,3 +40,8 @@
 == FRAM ==
 * 0x0000-0x07ff ( 2kb) -> config
 * 0x0800-0x0fff ( 2kb) -> list of current posititions in playlists
+
+= Keywords =
+* Push mp3s to box
+* Absolute & relative min/max volume (media + alarms)
+* Alarm clock (card associated settings)
