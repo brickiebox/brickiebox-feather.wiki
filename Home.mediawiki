@@ -1,25 +1,36 @@
-# Epic Ideas
+== Epic Ideas ==
 
-* Playback
-** RFID/NFC triggered playback from SD
-*** Playlist: M3U / ID3 Track# / Filename
-** Volume control
+=== Playback ===
+* RFID/NFC triggered playback from SD
+** Playlist: M3U / ID3 Track# / Filename
+* Volume control
 
-* Configuration
-** SD card
-** User interface
-*** Webserver
-*** USB: QT+QtUsb->QNetworkAccessUsbBackend / WebUSB
+=== Database ===
+* UID -> Title, Image, playlist, play-mode (album, audiobook, random, ...)
+
+=== Configuration ===
+* Usage control
+** Global on/off times
+** Regular time allowances
+** Last-round (good night)
 
 
-# Misc
-* SD Card
-** /mp3
-** /brickie/config/hardware.ini (SPI pins, I2C adresses)
-** /brickie/config/system.ini (WiFi configs, update servers, power mgmt, ...)
-** /brickie/config/brickie.ini (subsystems, music sources, max volume, ...)
-** /brickie/database/<UID>.ini (playlist)
-** /brickie/firmware/feather.bin
-* FRAM
-** 0x0000-0x07ff ( 2kb) -> config
-** 0x0800-0x0fff ( 2kb) -> list of current posititions in playlists
+== Misc ==
+
+=== Interfaces ===
+* SD card (INI file)
+* WiFi Webserver
+* USB: QT+QtUsb->QNetworkAccessUsbBackend & WebUSB
+* MQTT
+
+=== SD Card ===
+* /mp3
+* /brickie/config/hardware.ini (SPI pins, I2C adresses)
+* /brickie/config/system.ini (WiFi configs, update servers, power mgmt, ...)
+* /brickie/config/brickie.ini (subsystems, music sources, max volume, ...)
+* /brickie/database/<UID>.ini (playlist)
+* /brickie/firmware/feather.bin
+
+=== FRAM ===
+* 0x0000-0x07ff ( 2kb) -> config
+* 0x0800-0x0fff ( 2kb) -> list of current posititions in playlists
