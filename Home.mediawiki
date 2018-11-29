@@ -1,13 +1,13 @@
-== Epic Ideas ==
+= Epic Ideas =
 
-=== Playback ===
+== Playback ==
 * RFID/NFC triggered playback from SD
 ** Playlist: M3U / ID3 Track# / Filename
 
-=== Database ===
+== Database ==
 * UID -> Title, Image, playlist, play-mode (album, audiobook, random, ...)
 
-=== Configuration ===
+== Configuration ==
 * Usage control
 ** General on/off times (block power-on, force power-off)
 ** Regular time allowances
@@ -21,15 +21,15 @@
 ** USB: ...
 ** RFID/NFC: polling interval, no-longer present retry count
 
-== Misc ==
+= Misc =
 
-=== Interfaces ===
+== Interfaces ==
 * SD card (INI file)
 * WiFi Webserver
 * USB: QT+QtUsb->QNetworkAccessUsbBackend & WebUSB
 * MQTT
 
-=== SD Card ===
+== SD Card ==
 * /mp3
 * /brickie/config/hardware.ini (SPI pins, I2C adresses)
 * /brickie/config/system.ini (WiFi configs, update servers, power mgmt, ...)
@@ -37,6 +37,6 @@
 * /brickie/database/<UID>.ini (playlist)
 * /brickie/firmware/feather.bin
 
-=== FRAM ===
+== FRAM ==
 * 0x0000-0x07ff ( 2kb) -> config
 * 0x0800-0x0fff ( 2kb) -> list of current posititions in playlists
