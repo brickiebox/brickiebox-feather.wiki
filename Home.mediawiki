@@ -3,6 +3,7 @@
 == Playback ==
 * RFID/NFC triggered playback from SD
 ** Playlist: M3U / ID3 Track# / Filename
+* Remote playing / Handover
 
 == Database ==
 * UID -> Title, Image, playlist, play-mode (album, audiobook, random, ...)
